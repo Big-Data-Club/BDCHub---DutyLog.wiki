@@ -6,7 +6,7 @@
 
 **Group:** L02_MƯỜI GIỜ KÉM BẢY
 
-> **Trạng thái chuẩn bị:** Tài liệu Assignment 2 tổng hợp từ thiết kế giao diện, nguyên mẫu tương tác và đối chiếu với Assignment 1. Riêng bảng ghi nhận kết quả thử nghiệm khả dụng trong [A2-Usability-Testing-and-Iterations](A2-Usability-Testing-and-Iterations) sẽ được cập nhật đầy đủ số liệu trước khi hoàn tất nộp bài.
+> **Trạng thái:** Tài liệu Assignment 2 đã đồng bộ với thiết kế giao diện, nguyên mẫu tương tác trên Figma, Behance Case Study và Product Landing Page.
 
 ---
 
@@ -14,7 +14,7 @@
 
 | Nội dung | Đường dẫn / trạng thái | Ghi chú kiểm tra |
 |---|---|---|
-| **Figma Project & Interactive Prototype** | [DutyLog trên Figma](https://www.figma.com/make/edHYn86d06Uh95uwZJ1Wqm/DutyLog?fullscreen=1&t=mm4kpDhtha3xpPrq-1&code-node-id=0-6) | Cần xác nhận quyền xem công khai không cần đăng nhập |
+| **Figma Project & Interactive Prototype** | [DutyLog trên Figma](https://www.figma.com/make/edHYn86d06Uh95uwZJ1Wqm/DutyLog?fullscreen=1&t=mm4kpDhtha3xpPrq-1&code-node-id=0-6) | Công khai |
 | **Behance Case Study** | [DutyLog — Quản lý & Đăng ký ca trực (UI/UX Design)](https://www.behance.net/gallery/258617873/DutyLog-Qun-ly-Dang-ky-ca-trc-UIUX-Design) | Công khai |
 | **Product Landing Page** | [bdc.hpcc.vn/projects/dutylog](https://bdc.hpcc.vn/projects/dutylog) | Công khai, responsive desktop/mobile |
 | **GitHub Wiki** | [BDCHub---DutyLog Wiki](https://github.com/Big-Data-Club/BDCHub---DutyLog/wiki) | Nguồn tại thư mục `wiki/` |

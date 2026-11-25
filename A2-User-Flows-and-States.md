@@ -105,7 +105,7 @@ flowchart TD
 - **Input minimization:** Ưu tiên quét camera (thẻ SV / QR) thay vì gõ tay; luồng đăng ký ca dùng chip ngày nằm ngang và thẻ chọn sẵn thay vì nhập form chữ.
 - **Readability & Color contrast:** Hệ màu nền sáng `#F2F4F8`, thẻ trắng `#FFFFFF`, chữ chính `#111A2E` đảm bảo độ tương phản cao; trạng thái không bao giờ chỉ dựa vào màu sắc mà luôn đi kèm nhãn chữ (`Vào phòng`, `Rời phòng`, `Còn chỗ`, `Đã đầy`) và icon phân biệt.
 - **Accessibility:** Gắn `accessibilityRole` (`button`, `tab`, `alert`), `accessibilityState` (`disabled`, `selected`), `accessibilityLabel` cho icon/nút không chữ.
-- **Interruption & Recovery:** Khôi phục phiên an toàn qua Keystore/Keychain (`expo-secure-store`), dùng `Idempotency-Key` chống đặt trùng khi mạng chập chờn và chặn quét lặp trong 30 giây.
+- **Interruption & Recovery:** Khôi phục phiên an toàn qua Keystore/Keychain (`expo-secure-store`), dùng `Idempotency-Key` chống đặt trùng khi mạng chập chờn, khóa quét lặp nhanh trên thiết bị (12 giây) và chống ghi trùng phía máy chủ (30 giây).
 
 ---
 
