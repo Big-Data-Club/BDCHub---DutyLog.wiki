@@ -83,3 +83,7 @@ flowchart LR
 - [Architecture Decision Records](https://github.com/Big-Data-Club/BDCHub---DutyLog/tree/main/docs/adr)
 
 **Maintainer rule:** changes to an API, schema, event, authorization decision, or deployment contract must update the reviewed technical source and its Wiki explanation in the same release cycle.
+
+## Assignment 3
+
+- [Product Release and Evaluation](Assignment-3)

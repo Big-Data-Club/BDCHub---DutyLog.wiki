@@ -66,3 +66,7 @@
 - [25 · Roadmap and Backend Gaps](Roadmap-and-Backend-Gaps)
 - [26 · Contributing](Contributing)
 - [27 · Documentation Governance](Documentation-Governance)
+
+## Assignment 3
+
+- [Product Release and Evaluation](Assignment-3)
