@@ -37,3 +37,7 @@ Expo EAS Build and published through GitHub Releases.
 
 User evaluation, monitoring analysis and subsequent
 improvements will be documented as evidence becomes available.
+
+## Beta Testing
+
+- [Beta Feedback and Product Improvement](Assignment-3-Beta-Feedback)
